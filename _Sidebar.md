@@ -1,5 +1,3 @@
- ![Logo Beact](https://github.com/BirdyWood/beact.kt/raw/main/src/main/resources/drawable/Logo_Icon.svg?raw=true)
-
  * [Installation](./Installation)
   * [Roadmap](./Roadmap)
   * [Doc](./Documentation)
