@@ -1,7 +1,8 @@
 BML Functions are the new kind of HTML tag added by Beact. They bring many tools that make easier to code websites
 
 > [!Note]
-> Be aware, new functions are coming soon!
+> New functions are coming soon!
+> Beact is still under development.
 
 ## $foreach
 
