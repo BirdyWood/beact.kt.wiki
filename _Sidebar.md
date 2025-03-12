@@ -5,4 +5,5 @@
     * [BML Functions](./BML%20Functions)
     * [BML Components](./BML%20Components)
     * [BML Variables](./BML%20Variables)
+    * [New specifications](./NewSpecs)
   * [Examples](./Examples)
