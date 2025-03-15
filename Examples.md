@@ -11,9 +11,9 @@
 </:BigTitle>
 
 <Layout title="Test">
-<$foreach range="10..20">
+  <$foreach range="10..20">
     <BigTitle Name="Title"><#times/></BigTitle>
-</$foreach>
+  </$foreach>
 </Layout>
 <:Login content="Login_content">
     <input />
@@ -39,7 +39,7 @@
         <b>Super cool</b>
     </div>
     <Login>
-    <button>J'achète</button>
+      <button>J'achète</button>
     </Login>
 </div>
 <script>
