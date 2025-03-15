@@ -64,3 +64,25 @@ In addition to the commons arguments, you can create your customs arguments. To 
   <p>A big description...</p>
 </BigTitle>
 ```
+
+# Already Defined Components
+Some components are already defined  and you can use these components without importing
+
+### List of Composants:
+
+**Layout**
+```xml
+<:Layout content="body">
+  <!DOCTYPE html>
+  <html>
+    <head>
+      <meta charset="UTF-8"/>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+      <title><#title/></title>
+    </head>
+    <body>
+      <#body/>
+    </body>
+  </html>
+</:Layout>
+```
