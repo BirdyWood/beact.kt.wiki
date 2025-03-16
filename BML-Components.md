@@ -65,12 +65,10 @@ In addition to the commons arguments, you can create your customs arguments. To 
 </BigTitle>
 ```
 
-# Already Defined Components
-Some components are already defined  and you can use these components without importing
+# Pre-imported Components
+Some components are pre-imported and you can use these components without importing them. Here are the pre-imported components: 
 
-### List of Composants:
-
-**Layout**
+### Layout
 ```xml
 <:Layout content="body">
   <!DOCTYPE html>
