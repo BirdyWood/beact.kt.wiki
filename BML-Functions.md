@@ -11,7 +11,7 @@ BML Functions are the new kind of HTML tag added by Beact. They bring many tools
 | `range` | `int..int` | **Required**. Specified the range of the function. |
 
 > [!TIP]
-> `a..b` means `a until b`
+> `a..b` means `a to b including`
 
 **Example:**
 ```html
@@ -24,6 +24,7 @@ BML Functions are the new kind of HTML tag added by Beact. They bring many tools
 <h1>0</h1>
 <h1>1</h1>
 <h1>2</h1>
+<h1>3</h1>
 ```
 
 ## $notExport
