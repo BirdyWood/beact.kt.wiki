@@ -65,8 +65,8 @@ In addition to the commons arguments, you can create your customs arguments. To 
 </BigTitle>
 ```
 
-# Pre-imported Components
-Some components are pre-imported and you can use these components without importing them. Here are the pre-imported components: 
+# Built-in Components
+Some components are built-in and you can use these components without importing them. Here are the pre-imported components: 
 
 ### Layout
 ```xml
