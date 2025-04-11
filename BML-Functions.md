@@ -52,7 +52,7 @@ Importing a file
 
 **Example:**
 ```html
-<$import src="script.js">
+<$import src="script.js"/>
 ```
 **Output:**
 ```html
